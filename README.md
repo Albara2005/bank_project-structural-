@@ -1,4 +1,4 @@
-# 💻 Bank Management System – Structured Programming
+# 💻 Bank Management System – Structural Programming
 
 A console-based Bank Management System developed using **C++ and Structured Programming (Procedural Programming)**.
 
