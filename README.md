@@ -1,108 +1,28 @@
-# 💻 Bank Management System – Structural Programming
+# Bank Management System — Structural Programming
 
-A console-based Bank Management System developed using **C++ and Structured Programming (Procedural Programming)**.
+A Windows console bank management program written in C++. It demonstrates client and user management, deposits, withdrawals, balance reports, permissions, and text-file storage.
 
-The project simulates basic banking operations and provides functionality for managing clients, user accounts, and financial transactions. It focuses on applying structured programming concepts, organizing code through functions, and handling data using structures and file operations.
+## Download and run
 
-## Features
+1. Download this repository as a ZIP and extract it.
+2. Open `Bank_Project.sln` from the extracted repository root.
+3. Install Visual Studio 2022 with the **Desktop development with C++** workload and a Windows 10/11 SDK.
+4. Select **x64** and **Debug** or **Release**, then choose **Build > Build Solution**.
+5. Run the `Bank_Project` target with **Debug > Start Without Debugging** (Ctrl+F5).
 
-### Client Management
-- Add new clients.
-- Update client information.
-- Delete existing clients.
-- Search for clients by account number.
-- Display all registered clients.
+The solution and its `Bank_Project.vcxproj` are both in the repository root. The solution now points directly to the project file, so it opens after ZIP extraction without requiring a special folder arrangement. The included text files are used for application data; keep them beside the project when running.
 
-### Banking Operations
-- Deposit money into client accounts.
-- Withdraw money with balance validation.
-- View client balances.
-- Calculate the total balance of all clients.
+## Files
 
-### User Management
-- User login and authentication.
-- Add new users.
-- Update user information.
-- Delete users.
-- Search for users.
-- Manage user permissions.
+- `Bank_Project.sln` — Visual Studio solution.
+- `Bank_Project.vcxproj` — C++ console application project (Visual Studio v143 toolset).
+- `Bank_Project.cpp` — application source.
+- `Bank_Project.vcxproj.filters` — Visual Studio file organization.
+- `CleintFile.txt` — client records (filename retained as used by the project).
+- `Users.txt` — user and permission records.
 
-### Access Control
-- Role-based permission management.
-- Restrict access to specific operations.
-- Support for different user access levels.
-
-## Technologies Used
-
-- **Programming Language:** C++
-- **Programming Paradigm:** Structured Programming (Procedural Programming)
-- **Data Structures:** Structs and Vectors
-- **Data Storage:** Text Files (File Handling)
-- **Development Environment:** Microsoft Visual Studio
-
-## Programming Concepts
-
-This project demonstrates practical implementation of:
-
-- Functions and modular programming.
-- Structures (`struct`).
-- Enumerations (`enum`).
-- Vectors (`std::vector`).
-- Conditional statements and loops.
-- Switch-case statements.
-- File input/output operations.
-- Data validation.
-- Basic permission management using bitwise operators.
-
-## Data Storage
-
-The application uses text files to store and retrieve information, including:
-
-- `CleintFile.txt` – Client information and account balances.
-- `Users.txt` – User information and permissions.
-
-## Project Structure
-
-```text
-Bank_Project/
-│
-├── Bank_Project.cpp
-├── Bank_Project.sln
-├── Bank_Project.vcxproj
-├── Bank_Project.vcxproj.filters
-│
-├── CleintFile.txt
-└── Users.txt
-```
-
-## How to Run
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/Albara2005/bank_project-structural-.git
-   ```
-
-2. Open `Bank_Project.sln` using Microsoft Visual Studio.
-
-3. Build the solution.
-
-4. Run the application.
-
-## Learning Objectives
-
-- Understanding Structured Programming principles.
-- Breaking down complex problems into smaller functions.
-- Working with structures and vectors.
-- Implementing file handling for data persistence.
-- Developing practical problem-solving skills using C++.
+The application may update the text files while running. Back them up before experimenting with the sample data. Do not store real customer, account, or password information in these files or publish it.
 
 ## Author
 
-**Albaraa Gharaibeh**
-
-GitHub: [@Albara2005](https://github.com/Albara2005)
-
----
-
-*Developed as a practical C++ project to demonstrate Structured Programming concepts and problem-solving techniques.*
+Albaraa Gharaibeh — [@Albara2005](https://github.com/Albara2005)
